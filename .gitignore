@@ -1,0 +1,61 @@
+# Keil / ARM build output
+Objects/
+Listings/
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.crf
+*.d
+*.lnp
+*.htm
+*.build_log.htm
+*.uvguix.*
+*.uvoptx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated datasets and models
+data/
+models/
+*.csv
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.onnx
+*.tflite
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local reference material and installers
+资料/
+*.pdf
+*.zip
+*.7z
+*.rar
+*.exe
+*.msi
